@@ -1,0 +1,14 @@
+{
+  "name": "test-x402-service",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Simple test x402 service with direct-transfer support",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "viem": "^2.21.0"
+  }
+}
